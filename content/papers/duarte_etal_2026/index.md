@@ -1,5 +1,5 @@
 ---
-title: "Morphological characterization of polyads from <i>Marlimorimia</i>, <i>Pityrocarpa</i>, and <i>Parapiptadenia</i> supports the recent circumscription of the Stryphnodendron clade (Caesalpinoideae: Mimoseae)" 
+title: "Morphological characterization of polyads from Marlimorimia, Pityrocarpa, and Parapiptadenia supports the recent circumscription of the Stryphnodendron clade (Caesalpinoideae: Mimoseae)" 
 date: 2026-05-26
 url: /duarte2026
 aliases: 

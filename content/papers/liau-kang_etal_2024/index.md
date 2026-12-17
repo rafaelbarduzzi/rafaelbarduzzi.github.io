@@ -1,5 +1,5 @@
 ---
-title: "More of almost the same: novel pollen descriptions uncover subtle morphological variation in <i>Mimosa</i> L. (Leguminosae, Mimoseae)" 
+title: "More of almost the same: novel pollen descriptions uncover subtle morphological variation in Mimosa L. (Leguminosae, Mimoseae)" 
 date: 2024-07-20
 url: /liau-kang2024
 aliases: 
