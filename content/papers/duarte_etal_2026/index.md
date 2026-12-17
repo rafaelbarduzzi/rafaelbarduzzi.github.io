@@ -18,8 +18,9 @@ editPost:
 ---
 
 ---
+#### Paper:
 
-- [Paper](https://doi.org/10.1590/1677-941X-ABB-2026-0041)
+- [Download Paper](https://doi.org/10.1590/1677-941X-ABB-2026-0041)
 
 ---
 

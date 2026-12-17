@@ -19,7 +19,9 @@ editPost:
 
 ---
 
-- [Paper](https://doi.org/10.1007/s40415-024-01033-8)
+#### Paper:
+
+- [Download Paper](https://doi.org/10.1007/s40415-024-01033-8)
 
 ---
 
