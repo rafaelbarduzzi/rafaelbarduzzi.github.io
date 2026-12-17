@@ -1,12 +1,12 @@
 ---
-title: "More of almost the same: novel pollen descriptions uncover subtle morphological variation in Mimosa L. (Leguminosae, Mimoseae)" 
+title: "More of almost the same: novel pollen descriptions uncover subtle morphological variation in <i>Mimosa</i> L. (Leguminosae, Mimoseae)" 
 date: 2024-07-20
 url: /liau-kang2024
 aliases: 
     - /liau-kang2024.html
 author: ["Stefany Liau-Kang", "<strong>Rafael F Barduzzi</strong>", "Gaston L Calderón", "Euclydes M Junior", "Marcelo F Simon", "Francisco A R Santos", "Leonardo M Borges"]
 description: "Paper description for search engines (less than 155 characters)" 
-summary: "Does our expanded sampling improve the current understanding of pollen disparity within the genus <i>Mimosa</i>, and clarify how morphological diversity is distributed across its phylogeny?"
+summary: "Does our expanded taxonomic sampling improve the current understanding of pollen morphological diversity within the genus <i>Mimosa</i>, and clarify how such diversity is distributed across its phylogeny?"
 cover:
     image: "liaukang2024_cover.jpg"
     alt: "Evolution of traits (a) pollen ornamentation and (b) exine thickness in the Stryphnodendron clade."
