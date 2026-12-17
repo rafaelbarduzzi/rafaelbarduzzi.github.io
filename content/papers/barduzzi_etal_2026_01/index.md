@@ -1,6 +1,6 @@
 ---
 title: "Tree thinking and alternative conceptions among undergraduate biology students" 
-date: 2025-09-17
+date: 2026-09-17
 url: /barduzzi2026_01
 aliases: 
     - /barduzzi2026_01.html
